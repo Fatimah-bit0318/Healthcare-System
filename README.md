@@ -56,7 +56,7 @@ A next-generation, intelligent healthcare management platform designed to provid
 ### 2. Installation
 ```bash
 # Clone the repository
-git clone https://github.com/tejashreee29/Healthcare-system-.git
+git clone <repository-url>
 cd Healthcare-system-
 
 # Install dependencies
@@ -81,6 +81,4 @@ Visit `http://localhost:3000` to experience the platform.
 ## 🔐 Security Disclaimer
 This project is an engineering research tool. While it uses enterprise-grade encryption patterns and AI context, it is **not a replacement for professional medical diagnosis**. Always consult a certified healthcare professional for medical emergencies.
 
----
 
-*Developed by [Tejashree Suvarna](https://github.com/tejashreee29) - 2026 Student Engineering Portfolio*
